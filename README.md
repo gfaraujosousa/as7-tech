@@ -12,7 +12,6 @@ AS7 Tech is developed by **Gabriel Sousa / gfaraujosousa** and licensed under th
 - **Mod ID:** `as7_tech`
 - **Minecraft:** `1.21.1`
 - **Loader:** NeoForge
-- **Language:** Java 21
 - **License:** MIT
 - **Author:** Gabriel Sousa / gfaraujosousa
 
@@ -54,9 +53,7 @@ Implemented foundation:
 - Osmium material set
 - Osmium ore and deepslate osmium ore
 - Common `c:` compatibility tags
-- Datagen for models, blockstates, recipes, loot tables, language, tags, and worldgen
 - NeoForge capabilities for energy and item automation
-- GitHub Actions build workflow
 
 The MVP gameplay loop is:
 
@@ -150,41 +147,6 @@ The mod uses NeoForge capabilities and common tags where practical, especially:
 - `IEnergyStorage` for FE/RF-style energy
 - `IItemHandler` for item automation
 - Common `c:` tags such as `c:ingots/osmium`, `c:dusts/osmium`, and `c:ores/osmium`
-
-## Development
-
-Requirements:
-
-- Java 21
-- Minecraft 1.21.1
-- NeoForge 21.1.x
-
-Useful Gradle tasks:
-
-```powershell
-.\gradlew.bat build
-.\gradlew.bat runData
-.\gradlew.bat runClient
-.\gradlew.bat runServer
-```
-
-Generated resources live in:
-
-```text
-src/generated/resources
-```
-
-The project is built around datagen from the beginning so resources stay consistent and reviewable.
-
-## GitHub Actions
-
-The repository includes a GitHub Actions workflow that builds the mod automatically on pushes, pull requests, version tags, and manual runs.
-
-Build artifacts can be downloaded from:
-
-```text
-GitHub -> Actions -> Build AS7 Tech -> Artifacts
-```
 
 ## Contributing
 

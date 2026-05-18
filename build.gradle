@@ -170,11 +170,40 @@ publishing {
     publications {
         register('mavenJava', MavenPublication) {
             from components.java
+
+            pom {
+                name = mod_name
+                description = 'A NeoForge technical progression mod for Minecraft 1.21.1.'
+                url = 'https://github.com/gfaraujosousa/as7-tech'
+                licenses {
+                    license {
+                        name = 'MIT License'
+                        url = 'https://opensource.org/licenses/MIT'
+                    }
+                }
+                developers {
+                    developer {
+                        id = 'gfaraujosousa'
+                        name = 'Gabriel Sousa'
+                        url = 'https://github.com/gfaraujosousa'
+                    }
+                }
+                scm {
+                    connection = 'scm:git:https://github.com/gfaraujosousa/as7-tech.git'
+                    developerConnection = 'scm:git:https://github.com/gfaraujosousa/as7-tech.git'
+                    url = 'https://github.com/gfaraujosousa/as7-tech'
+                }
+            }
         }
     }
     repositories {
         maven {
-            url "file://${project.projectDir}/repo"
+            name = 'GitHubPackages'
+            url = uri('https://maven.pkg.github.com/gfaraujosousa/as7-tech')
+            credentials {
+                username = System.getenv('GITHUB_ACTOR') ?: ''
+                password = System.getenv('GITHUB_TOKEN') ?: ''
+            }
         }
     }
 }
