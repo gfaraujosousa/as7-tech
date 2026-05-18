@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "as7_tech:basic_circuit"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "tag": "c:plates/osmium"
+    }
+  },
+  "pattern": [
+    "PIP",
+    "ICI",
+    "PIP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "as7_tech:machine_frame"
+  }
+}

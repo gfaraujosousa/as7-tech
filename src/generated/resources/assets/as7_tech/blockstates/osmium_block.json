@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "as7_tech:block/osmium_block"
+    }
+  }
+}

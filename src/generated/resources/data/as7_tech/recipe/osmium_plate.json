@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/osmium"
+    }
+  },
+  "pattern": [
+    "II"
+  ],
+  "result": {
+    "count": 1,
+    "id": "as7_tech:osmium_plate"
+  }
+}

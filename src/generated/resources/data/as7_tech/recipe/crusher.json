@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "as7_tech:basic_circuit"
+    },
+    "F": {
+      "item": "as7_tech:machine_frame"
+    },
+    "G": {
+      "tag": "c:gears/osmium"
+    },
+    "P": {
+      "tag": "c:plates/osmium"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "CFC",
+    "PGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "as7_tech:crusher"
+  }
+}

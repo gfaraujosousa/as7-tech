@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "as7_tech:basic_circuit"
+    },
+    "E": {
+      "item": "as7_tech:energy_core"
+    },
+    "F": {
+      "item": "as7_tech:machine_frame"
+    }
+  },
+  "pattern": [
+    "CEC",
+    "EFE",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "as7_tech:alloy_smelter"
+  }
+}

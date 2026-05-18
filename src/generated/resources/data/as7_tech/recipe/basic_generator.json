@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "as7_tech:basic_circuit"
+    },
+    "E": {
+      "item": "as7_tech:energy_core"
+    },
+    "F": {
+      "item": "as7_tech:machine_frame"
+    },
+    "N": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "pattern": [
+    " C ",
+    "EFE",
+    " N "
+  ],
+  "result": {
+    "count": 1,
+    "id": "as7_tech:basic_generator"
+  }
+}

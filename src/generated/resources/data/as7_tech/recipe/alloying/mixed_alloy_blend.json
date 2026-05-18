@@ -1,0 +1,18 @@
+{
+  "type": "as7_tech:alloying",
+  "energy_per_tick": 32,
+  "group": "basic_alloy",
+  "ingredients": [
+    {
+      "tag": "c:dusts/osmium"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "processing_time": 160,
+  "result": {
+    "count": 2,
+    "id": "as7_tech:mixed_alloy_blend"
+  }
+}

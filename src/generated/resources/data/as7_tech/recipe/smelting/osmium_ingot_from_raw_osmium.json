@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "smelting",
+  "ingredient": {
+    "item": "as7_tech:raw_osmium"
+  },
+  "result": {
+    "count": 1,
+    "id": "as7_tech:osmium_ingot"
+  }
+}

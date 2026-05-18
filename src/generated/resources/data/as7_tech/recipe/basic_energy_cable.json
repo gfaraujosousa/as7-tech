@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "O": {
+      "tag": "c:ingots/osmium"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "RRR",
+    "OOO"
+  ],
+  "result": {
+    "count": 8,
+    "id": "as7_tech:basic_energy_cable"
+  }
+}

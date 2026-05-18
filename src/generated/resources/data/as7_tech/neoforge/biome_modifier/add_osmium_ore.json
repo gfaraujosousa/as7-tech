@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "as7_tech:osmium_ore",
+  "step": "underground_ores"
+}

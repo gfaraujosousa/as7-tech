@@ -1,0 +1,18 @@
+{
+  "type": "as7_tech:alloying",
+  "energy_per_tick": 48,
+  "group": "basic_alloy",
+  "ingredients": [
+    {
+      "tag": "c:dusts/osmium"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "processing_time": 240,
+  "result": {
+    "count": 1,
+    "id": "as7_tech:basic_alloy_ingot"
+  }
+}
