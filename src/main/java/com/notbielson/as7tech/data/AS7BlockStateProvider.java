@@ -14,16 +14,19 @@ public class AS7BlockStateProvider extends BlockStateProvider {
 
     @Override
     protected void registerStatesAndModels() {
-        simpleBlockWithItem(AS7Blocks.OSMIUM_ORE.get(), models().cubeAll("osmium_ore", mcLoc("block/stone")));
-        simpleBlockWithItem(AS7Blocks.DEEPSLATE_OSMIUM_ORE.get(), models().cubeAll("deepslate_osmium_ore", mcLoc("block/deepslate")));
-        simpleBlockWithItem(AS7Blocks.OSMIUM_BLOCK.get(), models().cubeAll("osmium_block", mcLoc("block/purple_concrete")));
+        simpleBlockWithItem(AS7Blocks.OSMIUM_ORE.get(), modCube("osmium_ore"));
+        simpleBlockWithItem(AS7Blocks.DEEPSLATE_OSMIUM_ORE.get(), modCube("deepslate_osmium_ore"));
+        simpleBlockWithItem(AS7Blocks.OSMIUM_BLOCK.get(), modCube("osmium_block"));
 
-        ModelFile machineModel = models().cubeAll("machine_casing_black", mcLoc("block/black_concrete"));
-        simpleBlockWithItem(AS7Blocks.BASIC_ENERGY_CELL.get(), machineModel);
-        simpleBlockWithItem(AS7Blocks.BASIC_GENERATOR.get(), machineModel);
-        simpleBlockWithItem(AS7Blocks.CRUSHER.get(), machineModel);
-        simpleBlockWithItem(AS7Blocks.ELECTRIC_FURNACE.get(), machineModel);
-        simpleBlockWithItem(AS7Blocks.ALLOY_SMELTER.get(), machineModel);
-        simpleBlockWithItem(AS7Blocks.BASIC_ENERGY_CABLE.get(), models().cubeAll("basic_energy_cable", mcLoc("block/lime_concrete")));
+        simpleBlockWithItem(AS7Blocks.BASIC_ENERGY_CELL.get(), modCube("basic_energy_cell"));
+        simpleBlockWithItem(AS7Blocks.BASIC_GENERATOR.get(), modCube("basic_generator"));
+        simpleBlockWithItem(AS7Blocks.CRUSHER.get(), modCube("crusher"));
+        simpleBlockWithItem(AS7Blocks.ELECTRIC_FURNACE.get(), modCube("electric_furnace"));
+        simpleBlockWithItem(AS7Blocks.ALLOY_SMELTER.get(), modCube("alloy_smelter"));
+        simpleBlockWithItem(AS7Blocks.BASIC_ENERGY_CABLE.get(), modCube("basic_energy_cable"));
+    }
+
+    private ModelFile modCube(String blockName) {
+        return models().cubeAll(blockName, modLoc("block/" + blockName));
     }
 }

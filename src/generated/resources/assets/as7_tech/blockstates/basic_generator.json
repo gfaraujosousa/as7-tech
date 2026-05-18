@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "as7_tech:block/machine_casing_black"
+      "model": "as7_tech:block/basic_generator"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "minecraft:item/iron_ingot"
+    "layer0": "as7_tech:item/machine_frame"
   }
 }

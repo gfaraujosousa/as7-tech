@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "minecraft:block/deepslate"
+    "all": "as7_tech:block/deepslate_osmium_ore"
   }
 }
