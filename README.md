@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="docs/logo_as7tech.png" alt="AS7 Tech logo" width="360">
+</p>
+
 # AS7 Tech
 
 **AS7 Tech** is a technical progression mod for **Minecraft 1.21.1** built with **NeoForge**.
 
 The goal is to grow from a clean, vanilla-friendly technology foundation into a large industrial ecosystem with energy, machines, logistics, materials, automation, and eventually a mysterious post-game layer called **Stellar progression**.
 
-AS7 Tech is developed by **Gabriel Sousa / gfaraujosousa** and licensed under the **MIT License**.
+AS7 Tech is developed by **gfaraujosousa** and licensed under the **MIT License**.
 
 ## Project Identity
 
@@ -13,7 +17,7 @@ AS7 Tech is developed by **Gabriel Sousa / gfaraujosousa** and licensed under th
 - **Minecraft:** `1.21.1`
 - **Loader:** NeoForge
 - **License:** MIT
-- **Author:** Gabriel Sousa / gfaraujosousa
+- **Author:** gfaraujosousa
 
 ## Vision
 

@@ -184,7 +184,7 @@ publishing {
                 developers {
                     developer {
                         id = 'gfaraujosousa'
-                        name = 'Gabriel Sousa'
+                        name = 'gfaraujosousa'
                         url = 'https://github.com/gfaraujosousa'
                     }
                 }
